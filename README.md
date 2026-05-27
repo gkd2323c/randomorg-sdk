@@ -2,10 +2,12 @@
 
 基于 [random.org](https://www.random.org) 的真随机数 API 封装。random.org 使用大气噪声生成真正的随机数，与伪随机数生成器（PRNG）不同，其结果不可预测。
 
+GitHub: [gkd2323c/randomorg-sdk](https://github.com/gkd2323c/randomorg-sdk)
+
 ## 安装
 
 ```bash
-pip install randomorg-sdk/
+pip install git+https://github.com/gkd2323c/randomorg-sdk.git
 # 或从本地路径安装
 pip install -e ./randomorg-sdk
 ```
