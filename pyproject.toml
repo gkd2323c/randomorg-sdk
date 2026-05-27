@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "randomorg-sdk"
+version = "0.1.0"
+description = "RANDOM.ORG 真随机数 API Python SDK — 基于大气噪声的真随机数生成"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Hanako" },
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/randomorg-sdk"
+
+[tool.setuptools.packages.find]
+include = ["randomorg*"]
